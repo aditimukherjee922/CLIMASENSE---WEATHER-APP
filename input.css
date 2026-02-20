@@ -1,0 +1,150 @@
+/* General Body Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #33abe2e0; /* Light gray background */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* Main Section */
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #0c139b;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 7, 12, 0.897);
+}
+
+/* Search Section */
+.location-input {
+    background-color: #fffc52ce; /* Light blue input background */
+    border: 1px solid #0c1320; /* Soft blue border */
+    border-radius: 80px;
+    padding: 20px;
+    width: 80%;
+    color: #333;
+    font-size: 1rem;
+    font-weight: bolder;
+    opacity: 1;
+
+}
+
+.location-search, .track-location {
+    background-color: #f5ef41c3; /* Dark blue for buttons */
+    color: #101213;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background 0.3s;
+    font-weight: bolder;
+}
+.location-input {
+    font-weight: bold; /* Makes the text bold */
+    color: #090808; /* Dark color for the text, adjust as needed */
+    font-size: 1rem; /* Adjusts the font size for better readability */
+}
+
+.location-input::placeholder {
+    color: #0a0505; /* Slightly lighter dark color for placeholder text */
+    opacity: 6; /* Ensures placeholder text is fully visible */
+    font-weight: bold;
+}
+
+/* Main Weather Data Section */
+.main-weather-section {
+    text-align: center;
+    padding: 10px;
+    background-color: #1e6ed0c9; /* Light blue for weather data section */
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.location-weather {
+    font-size: 1.5rem;
+    color: #4a90e2; /* Dark blue for weather name */
+
+}
+
+.location-temp {
+    font-size: 2.5rem;
+    color: #333; /* Dark gray for temperature */
+}
+
+.location-date-time {
+    font-size: 1rem;
+    color: #121010; /* Light gray for date and time */
+}
+
+.location-weather-description {
+    font-size: 1.2rem;
+    color: #333; /* Dark gray for weather description */
+    margin-top: 10px;
+}
+
+/* Other Weather Details Main Section */
+.bg-slate-100 {
+    background-color: #f9fafb; /* Soft light gray for main weather container */
+}
+
+/* Recent Searches and Extended Forecast */
+.recent-search-heading, .extended-forecast-heading {
+    background-color: #edfbff; /* Dark blue for headings */
+    color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+
+/* Extended Forecast Cards */
+.extended-forecast-container article {
+    background-color: #73bff2d3; /* White background for cards */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.888);
+    padding: 15px;
+    text-align: center;
+    color: #333;
+}
+
+/* Today's Highlight Section */
+.other-weather-details-section-heading {
+    color: #060708; /* Dark blue for heading */
+    font-size: 1rem;
+    font-weight: bolder;
+    
+}
+
+.other-weather-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+}
+
+.other-weather-section article {
+    background-color: #1714d3be; /* White background for cards */
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(1, 11, 28, 0.936);
+    padding: 20px;
+    text-align: center;
+    min-width: 150px;
+}
+
+/* Font styling for highlight cards */
+.other-weather-section article h3 {
+    font-size: 1.2rem;
+    font-weight: bolder;
+    color: white /* white for title */
+    
+}
+
+.other-weather-section article p {
+    font-size: 1.5rem;
+    color: #333;
+}
